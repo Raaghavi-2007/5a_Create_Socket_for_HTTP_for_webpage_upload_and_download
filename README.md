@@ -86,6 +86,9 @@ s.close()
 </html>
 ```
 ## OUTPUT:
+### index.html:
+<img width="1920" height="1080" alt="Screenshot (240)" src="https://github.com/user-attachments/assets/214680f2-377b-4274-a064-ef1ae86711fe" />
+
 ### Server Output:
 <img width="1920" height="1080" alt="Screenshot (241)" src="https://github.com/user-attachments/assets/7f997959-3238-4492-88b4-efa7fba26d23" />
 
