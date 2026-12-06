@@ -77,13 +77,14 @@ else:
 s.close()
 ```
 ### index.html:
+```
 <html>
 <body>
 <h1>Welcome to My Webpage!</h1>
 <p>File Downloaded Successfully.</p>
 </body>
 </html>
-
+```
 ## OUTPUT:
 ### Server Output:
 <img width="1920" height="1080" alt="Screenshot (241)" src="https://github.com/user-attachments/assets/7f997959-3238-4492-88b4-efa7fba26d23" />
